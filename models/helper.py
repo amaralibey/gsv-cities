@@ -69,7 +69,7 @@ def get_aggregator(agg_arch='ConvAP', agg_config={}):
 
 # -------------------------------------
 def print_nb_params(m):
-    """Prints the numbe of trainable parameters in the model
+    """Prints the number of trainable parameters in the model
 
     Args:
         m (nn.Module): PyTorch model
